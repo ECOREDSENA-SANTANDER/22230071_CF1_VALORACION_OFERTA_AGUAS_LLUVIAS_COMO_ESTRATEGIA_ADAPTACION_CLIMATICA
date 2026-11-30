@@ -216,6 +216,11 @@ export default {
       significado:
         'valor de precipitación obtenido mediante proyecciones climáticas para un escenario y horizonte temporal determinados. representa una posible condición futura y no una predicción exacta.',
     },
+    {
+      termino: 'Serie histórica de precipitación',
+      significado:
+        'conjunto organizado cronológicamente de registros de precipitación correspondientes a un periodo determinado y estructurados según una frecuencia temporal definida.',
+    }
   ],
   referencias: [
     {
@@ -325,12 +330,12 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: '--',
+          nombre: 'Laura Paola Gelvez Manosalva',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: '--',
+          nombre: 'Sandra Liliana Cristancho Cruz',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },

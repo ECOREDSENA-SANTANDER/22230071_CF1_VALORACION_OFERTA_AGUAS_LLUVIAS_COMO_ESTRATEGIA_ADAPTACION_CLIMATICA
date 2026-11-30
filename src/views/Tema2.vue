@@ -41,7 +41,7 @@
       p.mb-5(data-aos='fade-right') El Panel Intergubernamental sobre Cambio Climático (Intergovernmental Panel on Climate Change, IPCC) fue creado en 1988 con el propósito de realizar evaluaciones periódicas del conocimiento disponible sobre el cambio climático. Estas evaluaciones constituyen un referente para comprender la evolución del sistema climático y sus posibles consecuencias.
       
       .cajon.color-acento-botones.p-4.mb-5(data-aos='fade-right')
-        p.mb-0 La relación entre el IPCC, el Sexto Informe de Evaluación (Sixth Assessment Report, AR6), las Trayectorias Socioeconómicas Compartidas (Shared Socioeconomic Pathways, SSP), los modelos del Proyecto de Intercomparación de Modelos Acoplados, fase 6 (Coupled Model Intercomparison Project Phase 6, CMIP6) y las proyecciones de precipitación se presenta en la siguiente figura.
+        p.mb-0 La relación entre el IPCC, el Sexto Informe de Evaluación (Sixth Assessment Report, AR6), las Trayectorias Socioeconómicas Compartidas (#[i Shared Socioeconomic Pathways], SSP), los modelos del Proyecto de Intercomparación de Modelos Acoplados, fase 6 (Coupled Model Intercomparison Project Phase 6, CMIP6) y las proyecciones de precipitación se presenta en la siguiente figura.
       
       .row.justify-content-center.mb-5(data-aos='fade-right')
         .col-sm-12.col-lg-12
@@ -62,7 +62,7 @@
       
       
       img.d-none.d-lg-block.mb-5(src='@/assets/curso/temas/t2/5.png')
-      p.mb-3(data-aos='fade-right') El IPCC utiliza las Trayectorias Socioeconómicas Compartidas o Shared Socioeconomic Pathways (SSP) como parte del marco de escenarios empleado en su Sexto Informe de Evaluación. La denominación de cada escenario combina una trayectoria socioeconómica (el primer número), con un nivel aproximado de forzamiento radiativo al año 2100 (el segundo número). Por ejemplo, en SSP2-4.5, el número 2 identifica la trayectoria socioeconómica SSP2 y 4.5 corresponde al nivel de forzamiento radiativo aproximado asociado al escenario.
+      p.mb-3(data-aos='fade-right') El IPCC utiliza las Trayectorias Socioeconómicas Compartidas o #[i Shared Socioeconomic Pathways] (SSP) como parte del marco de escenarios empleado en su Sexto Informe de Evaluación. La denominación de cada escenario combina una trayectoria socioeconómica (el primer número), con un nivel aproximado de forzamiento radiativo al año 2100 (el segundo número). Por ejemplo, en SSP2-4.5, el número 2 identifica la trayectoria socioeconómica SSP2 y 4.5 corresponde al nivel de forzamiento radiativo aproximado asociado al escenario.
       p.mb-5(data-aos='fade-right') Es importante aclarar que SSP no significa directamente cambio climático. El escenario integra una trayectoria socioeconómica y climática. Por ello, dos escenarios con trayectorias socioeconómicas distintas pueden conducir a niveles similares de forzamiento, mientras que una misma trayectoria socioeconómica puede analizarse bajo distintos niveles de mitigación.
       
       

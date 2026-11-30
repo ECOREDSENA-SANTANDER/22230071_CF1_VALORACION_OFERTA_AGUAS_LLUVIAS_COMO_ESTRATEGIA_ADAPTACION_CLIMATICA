@@ -91,7 +91,7 @@
         .col-sm-12.col-lg-5.d-none.d-lg-block.mcus-1
           img(src='@/assets/curso/temas/t3/7.png')
         .col-sm-12.col-lg-7.p-4
-          p.mb-3.text-white Pregunta orientadora: ¿Cómo se ha comportado la precipitación en el área de estudio durante el periodo histórico analizado?
+          p.mb-3.text-white #[b Pregunta orientadora:] ¿Cómo se ha comportado la precipitación en el área de estudio durante el periodo histórico analizado?
 
           p.mb-3.text-white Esta hoja contiene la serie histórica de precipitación correspondiente al periodo de referencia seleccionado que, para esta herramienta, se establece inicialmente con un horizonte de 30 años.
 
