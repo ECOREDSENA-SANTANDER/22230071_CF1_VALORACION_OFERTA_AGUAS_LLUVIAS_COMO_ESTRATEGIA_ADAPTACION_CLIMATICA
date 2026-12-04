@@ -25,7 +25,7 @@
           .tarjeta.clr--pink.p-4.rounded-0.h-100
             .tarjeta.bg-white.p-4
               TarjetaAudio.color-acento-botones.mb-0.p-4(
-              texto="Pódcast: cuando la lluvia cambia: sequías, inundaciones y decisiones sobre el agua"
+              texto="Pódcast: proyecciones de precipitación bajo escenarios de cambio climático."
               :audio="require_src('@/assets/curso/temas/audio/podcast.mp3')"
           )
       
