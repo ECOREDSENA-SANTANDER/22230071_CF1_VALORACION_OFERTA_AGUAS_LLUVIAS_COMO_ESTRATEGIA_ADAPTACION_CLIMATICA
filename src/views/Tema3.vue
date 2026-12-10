@@ -59,7 +59,7 @@
                 img(src='@/assets/curso/temas/t3/4.svg')
               .col-sm-12.col-lg-8.mx-0.px-0
                 .bg-color-6.p-4
-                  h4.mb-0.text-center Pregunta orientadora
+                  h4.mb-0 Pregunta orientadora
                 .bg-color-1.p-4
                   p.mb-2 ¿Dónde está el área de estudio y de dónde provienen los datos que se van a utilizar?
                   p.mb-0 Esta hoja permite caracterizar el área de estudio y documentar las fuentes de información empleadas en el análisis de la precipitación.
@@ -134,7 +134,7 @@
 
       
       .cajon.color-acento-botones.p-4.mb-0(data-aos='fade-right')
-        p.mb-0.text-center #[b Resultado:] una serie histórica organizada, validada y trazable, que constituye la referencia para el análisis de escenarios futuros.
+        p.mb-0 #[b Resultado:] una serie histórica organizada, validada y trazable, que constituye la referencia para el análisis de escenarios futuros.
       
       Separador
       #t_3_3.titulo-segundo.color-acento-contenido(data-aos='fade-right')
@@ -205,7 +205,7 @@
               p.mb-2 • Cambio absoluto.  
               p.mb-5 • Cambio porcentual. 
 
-              p.mb-0 #[b Resultado:] una serie histórica organizada, validada y trazable, que constituye la referencia para el análisis de escenarios futuros.
+              p.mb-0 #[b Resultado:] una base de datos de precipitación futura, organizada por escenarios y horizontes temporales, que permite analizar diferentes posibles condiciones de disponibilidad de lluvia.
           .col-sm-12.col-lg-4.d-none.d-lg-block
             img(src='@/assets/curso/temas/t3/11.png')
 

@@ -222,9 +222,9 @@
           .col-sm-12.col-lg-10
             h4 Calcular el cambio porcentual
             p Ecuación 2. Cálculo de cambio porcentual
-            p #[b ΔP (%) = [(P futuro – P referencia) / P referencia] × 100]
+            p.fw-bold ΔP (%) = [(P futuro − P referencia) / P referencia] × 100 
             p Aplicando los valores:
-            p #[b ΔP (%) = [(1.080 – 1.200) / 1.200] × 100 = –10 %]
+            p.fw-bold ΔP (%) = [(1.080 − 1.200) / 1.200] × 100 = −10 % 
             p.mb-0 El resultado indica una disminución equivalente al 10 % respecto al periodo de referencia.
 
         .row.justify-content-center.mb-0(titulo='Paso 4')
@@ -235,7 +235,7 @@
             p.mb-0 La precipitación proyectada presenta una disminución de #[b 120 mm], equivalente al #[b 10 %] respecto de la referencia.
 
       .cajon.color-acento-botones.p-4.mb-5(data-aos='fade-right')
-        p.mb-0.text-center Nota. Cambio absoluto y cambio porcentual son magnitudes diferentes. Un cambio del 10 % no equivale a 10 mm de precipitación.
+        p.mb-0 Nota. Cambio absoluto y cambio porcentual son magnitudes diferentes. Un cambio del 10 % no equivale a 10 mm de precipitación.
 
       p.mb-3(data-aos='fade-right') Para complementar la interpretación de las proyecciones, se recomienda consultar el portal institucional del IDEAM y ubicar el recurso “Escenarios de cambio climático”. Allí se encuentra un visualizador que permite explorar, entre otros elementos, cambios proyectados de precipitación para diferentes escenarios SSP, horizontes temporales y áreas del territorio colombiano.
       p.mb-0(data-aos='fade-right') La consulta del visualizador tiene un propósito exploratorio y de interpretación espacial. Para análisis cuantitativos detallados deben utilizarse los datos originales disponibles en los recursos técnicos del IDEAM.

@@ -154,12 +154,12 @@ export default {
     {
       termino: 'Calidad del dato',
       significado:
-        'conjunto de características que permiten determinar si un dato es adecuado para el análisis. considera aspectos como completitud, consistencia, unidad de medida y presencia de valores faltantes o inconsistentes.',
+        'conjunto de características que permiten determinar si un dato es adecuado para el análisis. Considera aspectos como completitud, consistencia, unidad de medida y presencia de valores faltantes o inconsistentes.',
     },
     {
       termino: 'Cambio de precipitación',
       significado:
-        'variación de la precipitación proyectada respecto de una condición histórica de referencia. puede expresarse como cambio absoluto o porcentual e indicar posibles aumentos o disminuciones.',
+        'variación de la precipitación proyectada respecto de una condición histórica de referencia. Puede expresarse como cambio absoluto o porcentual e indicar posibles aumentos o disminuciones.',
     },
     {
       termino: 'Datos históricos de precipitación',
@@ -169,22 +169,22 @@ export default {
     {
       termino: 'Escenario de cambio climático',
       significado:
-        'representación plausible de una posible evolución futura del clima bajo determinadas condiciones socioeconómicas y de emisiones. no constituye una predicción exacta del futuro.',
+        'representación plausible de una posible evolución futura del clima bajo determinadas condiciones socioeconómicas y de emisiones. No constituye una predicción exacta del futuro.',
     },
     {
-      termino: 'Escenarios ssp',
+      termino: 'Escenarios SSP',
       significado:
-        'trayectorias socioeconómicas compartidas que representan posibles evoluciones de la sociedad y diferentes niveles de forzamiento radiativo empleados para generar y analizar proyecciones climáticas.',
+        ' Trayectorias Socioeconómicas Compartidas que representan posibles evoluciones de la sociedad y diferentes niveles de forzamiento radiativo empleados para generar y analizar proyecciones climáticas.',
     },
     {
       termino: 'Forzamiento radiativo',
       significado:
-        'alteración del balance energético del sistema climático producida por factores que modifican el flujo de energía de la tierra. en los escenarios ssp se expresa en w/m².',
+        'alteración del balance energético del sistema climático producida por factores que modifican el flujo de energía de la tierra. En los escenarios ssp se expresa en w/m².',
     },
     {
       termino: 'Fuente de información',
       significado:
-        'entidad, estación, base de datos, plataforma o producto climático del que procede un dato. su identificación permite establecer la procedencia y mantener la trazabilidad de la información.',
+        'entidad, estación, base de datos, plataforma o producto climático del que procede un dato. Su identificación permite establecer la procedencia y mantener la trazabilidad de la información.',
     },
     {
       termino: 'Horizonte temporal',
@@ -209,12 +209,17 @@ export default {
     {
       termino: 'Precipitación',
       significado:
-        'agua que cae desde la atmósfera hacia la superficie terrestre. en este componente constituye la variable climática principal para caracterizar las condiciones históricas y analizar posibles cambios futuros.',
+        'agua que cae desde la atmósfera hacia la superficie terrestre. En este componente constituye la variable climática principal para caracterizar las condiciones históricas y analizar posibles cambios futuros.',
     },
     {
       termino: 'Precipitación proyectada',
       significado:
-        'valor de precipitación obtenido mediante proyecciones climáticas para un escenario y horizonte temporal determinados. representa una posible condición futura y no una predicción exacta.',
+        'valor de precipitación obtenido mediante proyecciones climáticas para un escenario y horizonte temporal determinados. Representa una posible condición futura y no una predicción exacta.',
+    },
+    {
+      termino: 'Precipitación climática',
+      significado:
+        'descripción de una posible evolución futura del clima obtenida mediante modelos climáticos y condicionada por un escenario determinado. ',
     },
     {
       termino: 'Serie histórica de precipitación',
@@ -225,15 +230,15 @@ export default {
   referencias: [
     {
       referencia:
-        'Chen, D., Rojas, M., Samset, B. H., Cobb, K., Diongue Niang, A., Edwards, P., Emori, S., Faria, S. H., Hawkins, E., Hope, P., Huybrechts, P., Meinshausen, M., Mustafa, S. K., Plattner, G.-K., & Tréguier, A.-M. (2021). <i>Framing, context, and methods</i>. En V. Masson-Delmotte, P. Zhai, A. Pirani, S. L. Connors, C. Péan, S. Berger, N. Caud, Y. Chen, L. Goldfarb, M. I. Gomis, M. Huang, K. Leitzell, E. Lonnoy, J. B. R. Matthews, T. K. Maycock, T. Waterfield, O. Yelekçi, R. Yu, & B. Zhou (Eds.), <i>Climate change 2021: The physical science basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change</i> (pp. 147–286). Cambridge University Press.',
+        'Chen, D., Rojas, M., Samset, B. H., Cobb, K., Diongue Niang, A., Edwards, P., Emori, S., Faria, S. H., Hawkins, E., Hope, P., Huybrechts, P., Meinshausen, M., Mustafa, S. K., Plattner, G.-K., & Tréguier, A.-M. (2021). Framing, context, and methods. En V. Masson-Delmotte, P. Zhai, A. Pirani, S. L. Connors, C. Péan, S. Berger, N. Caud, Y. Chen, L. Goldfarb, M. I. Gomis, M. Huang, K. Leitzell, E. Lonnoy, J. B. R. Matthews, T. K. Maycock, T. Waterfield, O. Yelekçi, R. Yu, & B. Zhou (Eds.), Climate change 2021: The physical science basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change (pp. 147–286). Cambridge University Press.',
     },
     {
       referencia:
-        'Critchley, W., & Siegert, K. (1991). <i>Water harvesting: A manual for the design and construction of water harvesting schemes for plant production</i>. Food and Agriculture Organization of the United Nations.',
+        'Critchley, W., & Siegert, K. (1991). Water harvesting: A manual for the design and construction of water harvesting schemes for plant production. Food and Agriculture Organization of the United Nations.',
     },
     {
       referencia:
-        'Douville, H., Raghavan, K., Renwick, J., Allan, R. P., Arias, P. A., Barlow, M., Cerezo-Mota, R., Cherchi, A., Gan, T. Y., Gergis, J., Jiang, D., Khan, A., Pokam Mba, W., Rosenfeld, D., Tierney, J., & Zolina, O. (2021). <i>Water cycle changes</i>. En V. Masson-Delmotte, P. Zhai, A. Pirani, S. L. Connors, C. Péan, S. Berger, N. Caud, Y. Chen, L. Goldfarb, M. I. Gomis, M. Huang, K. Leitzell, E. Lonnoy, J. B. R. Matthews, T. K. Maycock, T. Waterfield, O. Yelekçi, R. Yu, & B. Zhou (Eds.), <i>Climate change 2021: The physical science basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change</i> (pp. 1055–1210). Cambridge University Press.',
+        'Douville, H., Raghavan, K., Renwick, J., Allan, R. P., Arias, P. A., Barlow, M., Cerezo-Mota, R., Cherchi, A., Gan, T. Y., Gergis, J., Jiang, D., Khan, A., Pokam Mba, W., Rosenfeld, D., Tierney, J., & Zolina, O. (2021). Water cycle changes. En V. Masson-Delmotte, P. Zhai, A. Pirani, S. L. Connors, C. Péan, S. Berger, N. Caud, Y. Chen, L. Goldfarb, M. I. Gomis, M. Huang, K. Leitzell, E. Lonnoy, J. B. R. Matthews, T. K. Maycock, T. Waterfield, O. Yelekçi, R. Yu, & B. Zhou (Eds.), Climate change 2021: The physical science basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change (pp. 1055–1210). Cambridge University Press.',
     },
     {
       referencia:
@@ -242,6 +247,9 @@ export default {
     {
       referencia:
         'Instituto de Hidrología, Meteorología y Estudios Ambientales. (12 de diciembre de 2024). El IDEAM presenta nuevas proyecciones climáticas para Colombia: Escenarios de cambio climático al 2100.',
+    },
+    {
+      referencia:'Instituto de Hidrología, Meteorología y Estudios Ambientales. (2026b). Guía metodológica de la elaboración de los escenarios de cambio climático de la Cuarta Comunicación Nacional de Cambio Climático de Colombia (Código GCI-G004).'
     },
     {
       referencia:
@@ -253,7 +261,7 @@ export default {
     },
     {
       referencia:
-        'Lee, J.-Y., Marotzke, J., Bala, G., Cao, L., Corti, S., Dunne, J. P., Engelbrecht, F., Fischer, E., Fyfe, J. C., Jones, C., Maycock, A., Mutemi, J., Ndiaye, O., Panickal, S., & Zhou, T. (2021). <i>Future global climate: Scenario-based projections and near-term information</i>. En V. Masson-Delmotte, P. Zhai, A. Pirani, S. L. Connors, C. Péan, S. Berger, N. Caud, Y. Chen, L. Goldfarb, M. I. Gomis, M. Huang, K. Leitzell, E. Lonnoy, J. B. R. Matthews, T. K. Maycock, T. Waterfield, O. Yelekçi, R. Yu, & B. Zhou (Eds.), <i>Climate change 2021: The physical science basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change</i> (pp. 553–672). Cambridge University Press.',
+        'Lee, J.-Y., Marotzke, J., Bala, G., Cao, L., Corti, S., Dunne, J. P., Engelbrecht, F., Fischer, E., Fyfe, J. C., Jones, C., Maycock, A., Mutemi, J., Ndiaye, O., Panickal, S., & Zhou, T. (2021). Future global climate: Scenario-based projections and near-term information. En V. Masson-Delmotte, P. Zhai, A. Pirani, S. L. Connors, C. Péan, S. Berger, N. Caud, Y. Chen, L. Goldfarb, M. I. Gomis, M. Huang, K. Leitzell, E. Lonnoy, J. B. R. Matthews, T. K. Maycock, T. Waterfield, O. Yelekçi, R. Yu, & B. Zhou (Eds.), Climate change 2021: The physical science basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change (pp. 553–672). Cambridge University Press.',
     },
     {
       referencia:
@@ -261,11 +269,11 @@ export default {
     },
     {
       referencia:
-        'World Meteorological Organization. (2008). <i>Guide to hydrological practices: Hydrology—From measurement to hydrological information</i> (6th ed., WMO-No. 168).',
+        'World Meteorological Organization. (2008). Guide to hydrological practices: Hydrology—From measurement to hydrological information (6th ed., WMO-No. 168).',
     },
     {
       referencia:
-        'World Meteorological Organization. (2025). <i>WMO climatological normals</i>.',
+        'World Meteorological Organization. (2025). WMO climatological normals.',
     },
   ],
   creditos: [
@@ -311,7 +319,7 @@ export default {
       autores: [
         {
           nombre: 'Marcos Yamid Rubiano Avellaneda',
-          cargo: 'Diseñadora de contenidos',
+          cargo: 'Diseñador de contenidos',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
@@ -330,12 +338,12 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: 'Laura Paola Gelvez Manosalva',
+          nombre: 'Erika Daniela Manrique Rueda',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Sandra Liliana Cristancho Cruz',
+          nombre: 'Laura Paola Gelvez Manosalva',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },
