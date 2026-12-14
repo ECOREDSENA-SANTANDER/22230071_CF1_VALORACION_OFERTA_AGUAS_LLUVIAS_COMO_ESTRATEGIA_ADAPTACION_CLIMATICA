@@ -165,7 +165,7 @@
               h3.mb-3 Horizontes temporales de precipitación histórica
             p.mb-5 Para ampliar la información sobre los horizontes temporales utilizados en el análisis de series históricas de precipitación, consulte la siguiente infografía descargable en formato PDF. En ella se presentan los periodos de análisis, su utilidad y algunas recomendaciones para su selección.
             a.boton.me-3.indicador__container(
-              :href="obtenerLink('/downloads/Anexo_02_Infografia_Horizontes_Temporales_Precipitacion_Historica.pdf')"
+              :href="obtenerLink('/downloads/Anexo_01_Infografia_Horizontes_Temporales_Precipitacion_Historica.pdf')"
               target="_blank"
               type="application/pdf"
               @mouseover="mostrarIndicador = false")
@@ -219,7 +219,7 @@
               h3.mb-3 Presentación anual de datos históricos de precipitación
             p.mb-5 Para ampliar la comprensión sobre la forma en que pueden organizarse y visualizarse los datos históricos de precipitación correspondientes a una serie anual, consulte la siguiente infografía descargable en formato PDF. En ella se presenta un ejemplo con metadatos de la serie, matriz de datos, resumen mensual, control de calidad, serie diaria de precipitación y distribución mensual.
             a.boton.me-3.indicador__container(
-              :href="obtenerLink('/downloads/Anexo_03_Infografia_Presentacion_Anual_Datos_Historicos_Precipitacion.pdf')"
+              :href="obtenerLink('/downloads/Anexo_02_Infografia_Presentacion_Anual_Datos_Historicos_Precipitacion.pdf')"
               target="_blank"
               type="application/pdf"
               @mouseover="mostrarIndicador = false")
@@ -241,7 +241,7 @@
                     h4.mb-1 Infografía
                     p.mb-0 Presentación multianual de datos históricos de precipitación.
                   .col-sm-auto
-                    a.boton.color-acento-botones.texto-blanco(:href="obtenerLink('/downloads/Anexo_04_Infografia_Presentacion_Multianual_Datos_Historicos_Precipitacion.pdf')" target="_blank")
+                    a.boton.color-acento-botones.texto-blanco(:href="obtenerLink('/downloads/Anexo_03_Infografia_Presentacion_Multianual_Datos_Historicos_Precipitacion.pdf')" target="_blank")
                       span Descargar
                       i.fas.fa-file-download
         .col-sm-12.col-lg-5.d-none.d-lg-block

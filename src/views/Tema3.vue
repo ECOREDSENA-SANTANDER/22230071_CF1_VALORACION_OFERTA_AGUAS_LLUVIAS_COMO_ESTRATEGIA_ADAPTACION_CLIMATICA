@@ -16,7 +16,7 @@
           img.d-none.d-lg-block.mb-4.wcus-2(src='@/assets/curso/temas/t3/2.svg')
           p.mb-3.text-white Luego de comprender cómo obtener e interpretar los datos históricos y proyectados, en este apartado se presenta una herramienta diseñada para el curso, mediante la cual se podrán registrar y organizar los datos utilizados en el análisis.
           p.mb-5.text-white Para desarrollar las actividades propuestas en este apartado, descargue la herramienta de cálculo que permitirá registrar, organizar y analizar la información histórica y proyectada de precipitación.
-          a.anexo.mb-0.mx-0(:href="obtenerLink('/downloads/Anexo_01_Herramienta_de_calculo_para_datos_de_precipitacion.xlsx')" target="_blank")
+          a.anexo.mb-0.mx-0(:href="obtenerLink('/downloads/Anexo_04_Herramienta_de_calculo_para_datos_de_precipitacion.xlsx')" target="_blank")
             .anexo__icono
               img(src="@/assets/template/icono-xls.svg")
             .anexo__texto

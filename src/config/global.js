@@ -179,7 +179,7 @@ export default {
     {
       termino: 'Forzamiento radiativo',
       significado:
-        'alteración del balance energético del sistema climático producida por factores que modifican el flujo de energía de la tierra. En los escenarios ssp se expresa en w/m².',
+        'alteración del balance energético del sistema climático producida por factores que modifican el flujo de energía de la tierra. En los escenarios SSP se expresa en W/m².',
     },
     {
       termino: 'Fuente de información',
@@ -248,12 +248,13 @@ export default {
       referencia:
         'Instituto de Hidrología, Meteorología y Estudios Ambientales. (12 de diciembre de 2024). El IDEAM presenta nuevas proyecciones climáticas para Colombia: Escenarios de cambio climático al 2100.',
     },
-    {
-      referencia:'Instituto de Hidrología, Meteorología y Estudios Ambientales. (2026b). Guía metodológica de la elaboración de los escenarios de cambio climático de la Cuarta Comunicación Nacional de Cambio Climático de Colombia (Código GCI-G004).'
-    },
+
     {
       referencia:
         'Instituto de Hidrología, Meteorología y Estudios Ambientales. (2026a). Escenarios de cambio climático de la Cuarta Comunicación de Colombia.',
+    },
+    {
+      referencia:'Instituto de Hidrología, Meteorología y Estudios Ambientales. (2026b). Guía metodológica de la elaboración de los escenarios de cambio climático de la Cuarta Comunicación Nacional de Cambio Climático de Colombia (Código GCI-G004).'
     },
     {
       referencia:
