@@ -1,6 +1,6 @@
 export default {
   global: {
-    Name: 'Lectura de datos de precipitación bajo diferentes escenarios',
+    Name: 'Caracterización de la precipitación histórica y futura del área de estudio',
     Description:
       'Este componente desarrolla la identificación de las condiciones de precipitación del área de estudio mediante el análisis de datos históricos y proyecciones climáticas. Integra fuentes de información, horizontes temporales, manejo de datos, variables, unidades y uso de la herramienta de cálculo para organizar, presentar e interpretar información histórica y futura.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',

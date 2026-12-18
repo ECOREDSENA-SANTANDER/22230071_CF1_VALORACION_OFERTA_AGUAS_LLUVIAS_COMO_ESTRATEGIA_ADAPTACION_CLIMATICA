@@ -1,2 +1,2 @@
 module.exports =
-  'Lectura de datos de precipitación bajo diferentes escenarios.'
+  'Caracterización de la precipitación histórica y futura del área de estudio.'
