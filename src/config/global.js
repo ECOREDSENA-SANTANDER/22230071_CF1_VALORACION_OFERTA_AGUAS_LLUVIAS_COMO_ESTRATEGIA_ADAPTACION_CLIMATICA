@@ -1,6 +1,6 @@
 export default {
   global: {
-    Name: 'Caracterización de la precipitación histórica y futura del área de estudio',
+    Name: 'Lectura de datos de precipitación bajo diferentes escenarios',
     Description:
       'Este componente desarrolla la identificación de las condiciones de precipitación del área de estudio mediante el análisis de datos históricos y proyecciones climáticas. Integra fuentes de información, horizontes temporales, manejo de datos, variables, unidades y uso de la herramienta de cálculo para organizar, presentar e interpretar información histórica y futura.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
@@ -179,7 +179,7 @@ export default {
     {
       termino: 'Forzamiento radiativo',
       significado:
-        'alteración del balance energético del sistema climático producida por factores que modifican el flujo de energía de la tierra. En los escenarios SSP se expresa en W/m².',
+        'alteración del balance energético del sistema climático producida por factores que modifican el flujo de energía de la Tierra. En los escenarios SSP se expresa en W/m².',
     },
     {
       termino: 'Fuente de información',
@@ -234,10 +234,6 @@ export default {
     },
     {
       referencia:
-        'Critchley, W., & Siegert, K. (1991). Water harvesting: A manual for the design and construction of water harvesting schemes for plant production. Food and Agriculture Organization of the United Nations.',
-    },
-    {
-      referencia:
         'Douville, H., Raghavan, K., Renwick, J., Allan, R. P., Arias, P. A., Barlow, M., Cerezo-Mota, R., Cherchi, A., Gan, T. Y., Gergis, J., Jiang, D., Khan, A., Pokam Mba, W., Rosenfeld, D., Tierney, J., & Zolina, O. (2021). Water cycle changes. En V. Masson-Delmotte, P. Zhai, A. Pirani, S. L. Connors, C. Péan, S. Berger, N. Caud, Y. Chen, L. Goldfarb, M. I. Gomis, M. Huang, K. Leitzell, E. Lonnoy, J. B. R. Matthews, T. K. Maycock, T. Waterfield, O. Yelekçi, R. Yu, & B. Zhou (Eds.), Climate change 2021: The physical science basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change (pp. 1055–1210). Cambridge University Press.',
     },
     {
@@ -251,7 +247,7 @@ export default {
 
     {
       referencia:
-        'Instituto de Hidrología, Meteorología y Estudios Ambientales. (2026a). Escenarios de cambio climático de la Cuarta Comunicación de Colombia.',
+        'Instituto de Hidrología, Meteorología y Estudios Ambientales. (2026a). Escenarios de cambio climático de la Cuarta Comunicación Nacional de Colombia.',
     },
     {
       referencia:'Instituto de Hidrología, Meteorología y Estudios Ambientales. (2026b). Guía metodológica de la elaboración de los escenarios de cambio climático de la Cuarta Comunicación Nacional de Cambio Climático de Colombia (Código GCI-G004).'
@@ -266,11 +262,11 @@ export default {
     },
     {
       referencia:
-        'Ministerio de Ambiente y Desarrollo Sostenible. (12 de julio de 2023). 5ta Conferencia Regional sobre IPCC y Cambio Climático: Unidos por la Acción Climática. Gobierno de Colombia.',
+        'Ministerio de Ambiente y Desarrollo Sostenible. (12 de julio de 2023). 5.ª Conferencia Regional sobre IPCC y Cambio Climático: Unidos por la Acción Climática. Gobierno de Colombia.',
     },
     {
       referencia:
-        'World Meteorological Organization. (2008). Guide to hydrological practices: Hydrology—From measurement to hydrological information (6th ed., WMO-No. 168).',
+        'World Meteorological Organization. (2008). Guide to hydrological practices: Hydrology—From measurement to hydrological information (6.ª ed., WMO-No. 168).',
     },
     {
       referencia:
@@ -324,12 +320,12 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Lizeth Karina Manchego Suarez',
+          nombre: 'Lizeth Karina Manchego Suárez',
           cargo: 'Desarrolladora <em>full stack</em>',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Maria Alejandra Vera Briceño',
+          nombre: 'María Alejandra Vera Briceño',
           cargo: 'Animadora y productora audiovisual',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -344,7 +340,7 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Laura Paola Gelvez Manosalva',
+          nombre: 'Laura Paola Gélvez Manosalva',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -353,7 +349,7 @@ export default {
   ],
   creditosAdicionales: {
     imagenes:
-      'Fotografías y vectores tomados de <a href="https://www.freepik.es/" target="_blank">www.freepik.es</a>, <a href="https://www.shutterstock.com/" target="_blank">www.shutterstock.com</a>, <a href="https://unsplash.com/" target="_blank">unsplash.com </a>y <a href="https://www.flaticon.com/" target="_blank">www.flaticon.com</a>',
+      'Fotografías y vectores tomados de <a href="https://www.magnific.com/es" target="_blank">https://www.magnific.com/es</a>, <a href="https://www.shutterstock.com/" target="_blank">www.shutterstock.com</a>, <a href="https://unsplash.com/" target="_blank">unsplash.com </a>y <a href="https://www.flaticon.com/" target="_blank">www.flaticon.com</a>',
     creativeCommons:
       'Licencia creative commons CC BY-NC-SA<br><a href="https://creativecommons.org/licenses/by-nc-sa/2.0/" target="_blank">ver licencia</a>',
   },

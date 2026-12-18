@@ -38,7 +38,7 @@
       
       img.d-none.d-lg-block.mb-5(src='@/assets/curso/temas/t2/3.png')(data-aos='fade-right')
       p.mb-3(data-aos='fade-right') Para abordar el análisis de la precipitación futura es necesario reconocer el marco científico que sustenta la construcción e interpretación de las proyecciones climáticas.
-      p.mb-5(data-aos='fade-right') El Panel Intergubernamental sobre Cambio Climático (Intergovernmental Panel on Climate Change, IPCC) fue creado en 1988 con el propósito de realizar evaluaciones periódicas del conocimiento disponible sobre el cambio climático. Estas evaluaciones constituyen un referente para comprender la evolución del sistema climático y sus posibles consecuencias.
+      p.mb-5(data-aos='fade-right') El Panel Intergubernamental sobre Cambio Climático (#[i Intergovernmental Panel on Climate Change], IPCC) fue creado en 1988 con el propósito de realizar evaluaciones periódicas del conocimiento disponible sobre el cambio climático. Estas evaluaciones constituyen un referente para comprender la evolución del sistema climático y sus posibles consecuencias.
       
       .cajon.color-acento-botones.p-4.mb-5(data-aos='fade-right')
         p.mb-0 La relación entre el IPCC, el Sexto Informe de Evaluación (Sixth Assessment Report, AR6), las Trayectorias Socioeconómicas Compartidas (#[i Shared Socioeconomic Pathways], SSP), los modelos del Proyecto de Intercomparación de Modelos Acoplados, fase 6 (Coupled Model Intercomparison Project Phase 6, CMIP6) y las proyecciones de precipitación se presenta en la siguiente figura.
@@ -62,7 +62,7 @@
       
       
       img.d-none.d-lg-block.mb-5(src='@/assets/curso/temas/t2/5.png')
-      p.mb-3(data-aos='fade-right') El IPCC utiliza las Trayectorias Socioeconómicas Compartidas o #[i Shared Socioeconomic Pathways] (SSP) como parte del marco de escenarios empleado en su Sexto Informe de Evaluación. La denominación de cada escenario combina una trayectoria socioeconómica (el primer número), con un nivel aproximado de forzamiento radiativo al año 2100 (el segundo número). Por ejemplo, en SSP2-4.5, el número 2 identifica la trayectoria socioeconómica SSP2 y 4.5 corresponde al nivel de forzamiento radiativo aproximado asociado al escenario.
+      p.mb-3(data-aos='fade-right') El IPCC utiliza las Trayectorias Socioeconómicas Compartidas o #[i Shared Socioeconomic Pathways] (SSP) como parte del marco de escenarios empleado en su Sexto Informe de Evaluación. La denominación de cada escenario combina una trayectoria socioeconómica (el primer número) con un nivel aproximado de forzamiento radiativo al año 2100 (el segundo número). Por ejemplo, en SSP2-4.5, el número 2 identifica la trayectoria socioeconómica SSP2 y 4.5 corresponde al nivel de forzamiento radiativo aproximado asociado al escenario.
       p.mb-5(data-aos='fade-right') Es importante aclarar que SSP no significa directamente cambio climático. El escenario integra una trayectoria socioeconómica y climática. Por ello, dos escenarios con trayectorias socioeconómicas distintas pueden conducir a niveles similares de forzamiento, mientras que una misma trayectoria socioeconómica puede analizarse bajo distintos niveles de mitigación.
       
       
@@ -147,7 +147,7 @@
             img.mb-4(src='@/assets/curso/temas/t2/13.svg', alt='Secuencia de una proyección climática: trayectoria, emisiones, forzamiento, modelo, proyección, variable, horizonte y área de análisis').mb-0
 
       .cajon.color-acento-contenido.p-4.mb-0(data-aos='fade-right')
-        p.mb-0 #[b Por ejemplo:] SSP2-4.5 → modelo climático → precipitación → 2041–2060 → área de estudio → cambio respecto al periodo de referencia.
+        p.mb-0 #[b Por ejemplo:] SSP2-4.5 → modelo climático → precipitación → 2041-2060 → área de estudio → cambio respecto al periodo de referencia.
 
 
 
@@ -170,7 +170,7 @@
                 img(src='@/assets/curso/temas/t2/15.svg')
               .col-sm-12.col-lg-10
                   p.mb-0 Un horizonte temporal corresponde a un periodo futuro de referencia utilizado en las proyecciones climáticas para analizar posibles cambios y comparar diferentes condiciones futuras.
-            p.mb-0 Una de las ventajas del visualizador del IDEAM es que permite analizar los cambios en distintos periodos del siglo XXI. Para la Cuarta Comunicación Nacional, las proyecciones se organizan en cuatro horizontes temporales: 2021–2040, 2041–2060, 2061–2080 y 2081–2100.
+            p.mb-0 Una de las ventajas del visualizador del IDEAM es que permite analizar los cambios en distintos periodos del siglo XXI. Para la Cuarta Comunicación Nacional, las proyecciones se organizan en cuatro horizontes temporales: 2021-2040, 2041-2060, 2061-2080 y 2081-2100.
       
       p.mb-5(data-aos='fade-right') El IDEAM dispone de información diferenciada para cada escenario y para cada uno de estos periodos. El visualizador contiene, por ejemplo, capas específicas de cambio de precipitación para SSP1-2.6, SSP2-4.5, SSP3-7.0 y SSP5-8.5 en cada horizonte temporal. 
 
@@ -178,7 +178,7 @@
         h4 Escenario y horizonte deben analizarse juntos
         p.mb-0 El cambio climático no se interpreta únicamente comparando escenarios; también es necesario analizar cómo cambia una variable a medida que avanza el horizonte temporal.
       
-      p.mb-5(data-aos='fade-right') Para una misma área de estudio se puede comparar SSP2-4.5 / 2021–2040 con SSP2-4.5 / 2041–2060 y posteriormente con SSP2-4.5 / 2081–2100. De esta manera, se puede identificar si la señal de cambio se mantiene, aumenta, disminuye o presenta una alta variabilidad. 
+      p.mb-5(data-aos='fade-right') Para una misma área de estudio se puede comparar SSP2-4.5 / 2021-2040 con SSP2-4.5 / 2041-2060 y posteriormente con SSP2-4.5 / 2081-2100. De esta manera, se puede identificar si la señal de cambio se mantiene, aumenta, disminuye o presenta una alta variabilidad. 
       
       
       .titulo-tercer-nivel.mb-5(data-aos='fade-right')
@@ -187,7 +187,7 @@
       
 
       img.d-none.d-lg-block.mb-5(src='@/assets/curso/temas/t2/16.png')(data-aos='fade-right')
-      p.mb-3(data-aos='fade-right') Para interpretar correctamente las proyecciones, es necesario diferenciar entre la precipitación histórica y el cambio proyectado. El periodo histórico constituye la referencia contra la cual se compara la condición futura. En la metodología de la Cuarta Comunicación Nacional, las series futuras se generaron tomando 1981–2010 como periodo histórico de referencia.
+      p.mb-3(data-aos='fade-right') Para interpretar correctamente las proyecciones, es necesario diferenciar entre la precipitación histórica y el cambio proyectado. El periodo histórico constituye la referencia contra la cual se compara la condición futura. En la metodología de la Cuarta Comunicación Nacional, las series futuras se generaron tomando 1981-2010 como periodo histórico de referencia.
       p.mb-5(data-aos='fade-right') El cambio de la precipitación puede expresarse de manera absoluta o porcentual. El siguiente ejemplo muestra cómo calcular e interpretar ambas magnitudes.
       
 
@@ -202,8 +202,8 @@
           .col-sm-12.col-lg-10
             h4 Identificar los valores
             p Para una zona se tiene:
-            p #[b Precipitación de referencia:] 1.200 mm
-            p.mb-0 #[b Precipitación futura:] 1.080 mm
+            p #[b Precipitación de referencia:] 1200 mm
+            p.mb-0 #[b Precipitación futura:] 1080 mm
 
         .row.justify-content-center.mb-0(titulo='Paso 2')
           .col-sm-12.col-lg-2.d-none.d-lg-block
@@ -211,9 +211,9 @@
           .col-sm-12.col-lg-10
             h4 Calcular el cambio absoluto
             p Ecuación 1. Cálculo de cambio absoluto
-            p #[b ΔP = P futuro – P referencia]
+            p #[b ΔP = P futuro - P referencia]
             p Aplicando los valores:
-            p #[b ΔP = 1.080 – 1.200 = –120 mm]
+            p #[b ΔP = 1080 - 1200 = -120 mm]
             p.mb-0 El resultado indica una disminución de #[b 120 mm] respecto al periodo de referencia.
 
         .row.justify-content-center.mb-0(titulo='Paso 3')
@@ -222,9 +222,9 @@
           .col-sm-12.col-lg-10
             h4 Calcular el cambio porcentual
             p Ecuación 2. Cálculo de cambio porcentual
-            p.fw-bold ΔP (%) = [(P futuro − P referencia) / P referencia] × 100 
+            p.fw-bold ΔP (%) = [(P futuro - P referencia) / P referencia] × 100 
             p Aplicando los valores:
-            p.fw-bold ΔP (%) = [(1.080 − 1.200) / 1.200] × 100 = −10 % 
+            p.fw-bold ΔP (%) = [(1080 - 1200) / 1200] × 100 = -10 % 
             p.mb-0 El resultado indica una disminución equivalente al 10 % respecto al periodo de referencia.
 
         .row.justify-content-center.mb-0(titulo='Paso 4')
@@ -252,7 +252,7 @@
         )
         .bloque-texto-g__texto.p-4.d-flex.flex-column
           p.mb-3 En el contexto colombiano, el análisis debe complementarse con la información oficial del IDEAM. La Guía metodológica de la elaboración de los escenarios de cambio climático de la Cuarta Comunicación Nacional de Cambio Climático de Colombia, código GCI-G004 y publicada en marzo de 2026, constituye una fuente técnica para comprender la metodología, los insumos, los modelos, los escenarios y las condiciones de utilización de las proyecciones nacionales (IDEAM, 2026b).
-          p.mb-0 La metodología de la Cuarta Comunicación Nacional genera series futuras a escala diaria para el periodo 2021–2100, cuyas condiciones de generación y utilización deben considerarse durante el análisis (IDEAM, 2026b).  
+          p.mb-0 La metodología de la Cuarta Comunicación Nacional genera series futuras a escala diaria para el periodo 2021-2100, cuyas condiciones de generación y utilización deben considerarse durante el análisis (IDEAM, 2026b).  
 
       p.mb-3(data-aos='fade-right') En el manejo de estos datos es fundamental diferenciar entre datos observados, información histórica modelada y proyecciones futuras. Cada categoría tiene un propósito y un nivel de incertidumbre diferentes, por lo que no debe mezclarse sin una identificación explícita.
 
@@ -312,7 +312,7 @@
                 .col-sm-12.col-lg-2.d-none.d-lg-block
                   img(src='@/assets/curso/temas/t2/24.svg')
                 .col-sm-12.col-lg-10
-                    p.mb-0 La comparación entre la precipitación histórica y la futura debe realizarse sobre periodos equivalentes y con unidades y escalas compatibles. Para cuantificar esta comparación se utilizan los cambios absoluto y porcentual desarrollados en el apartado 2.3.1. Estos resultados deben acompañarse de los valores absolutos, especialmente cuando la precipitación de referencia es baja.
+                    p.mb-0 La comparación entre la precipitación histórica y la futura debe realizarse sobre periodos equivalentes y con unidades y escalas compatibles. Para cuantificar esta comparación se utilizan los cambios absoluto y porcentual desarrollados en el ejemplo «Cómo calcular e interpretar el cambio de precipitación». Estos resultados deben acompañarse de los valores absolutos, especialmente cuando la precipitación de referencia es baja.
               p.mb-0 La interpretación debe incorporar la incertidumbre de las proyecciones. El IPCC utiliza conjuntos de modelos y medidas de acuerdo entre sí para comunicar la robustez de determinadas señales de cambio.
 
 

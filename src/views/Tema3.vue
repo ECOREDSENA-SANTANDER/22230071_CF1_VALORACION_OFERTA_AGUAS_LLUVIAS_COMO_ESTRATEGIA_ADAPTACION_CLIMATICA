@@ -20,7 +20,7 @@
             .anexo__icono
               img(src="@/assets/template/icono-xls.svg")
             .anexo__texto
-              p.mb-0.text-center #[b Anexo.] Herramienta de calculo para datos de precipitación.
+              p.mb-0.text-center #[b Anexo.] Herramienta de cálculo para datos de precipitación.
       
       
       .bg-primario.mb-0.px-5.py-4(data-aos='fade-right')
